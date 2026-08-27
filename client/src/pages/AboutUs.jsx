@@ -3,7 +3,6 @@ import {
   ShieldCheck,
   Blocks,
   FileCheck2,
-  Users,
   Sparkles,
   Zap,
   AlertTriangle,
@@ -14,39 +13,6 @@ import {
 } from "lucide-react";
 import PageHeader from "../components/ui/PageHeader";
 import Card from "../components/ui/Card";
-
-const TEAM = [
-  {
-    name: "Baidurja Biswas",
-    role: "Project Lead & Full-Stack Architect",
-    color: "from-indigo-500 to-purple-600",
-    description: "Designed core system architecture, React UI, state management, and API integrations.",
-  },
-  {
-    name: "Rahul Khurana",
-    role: "Blockchain & Smart Contract Engineer",
-    color: "from-cyan-500 to-blue-600",
-    description: "Engineered SHA-256 hash-chained ledger and Hardhat/Solidity ThreeWayMatch contract.",
-  },
-  {
-    name: "Khushbu Gandhi",
-    role: "AI & Fraud Detection Lead",
-    color: "from-emerald-500 to-teal-600",
-    description: "Architected rule-based fraud scoring engine and automated anomaly risk detection.",
-  },
-  {
-    name: "Vanshika Maheshwari",
-    role: "Frontend & UX Specialist",
-    color: "from-rose-500 to-pink-600",
-    description: "Crafted glassmorphic UI components, theme systems, and responsive layout styling.",
-  },
-  {
-    name: "Abhishek Gore",
-    role: "Backend & Database Architect",
-    color: "from-amber-500 to-orange-600",
-    description: "Built Express API controllers, MongoDB schema persistence, and zero-setup demo fallback.",
-  },
-];
 
 const STEPS = [
   {
@@ -112,46 +78,6 @@ export default function AboutUs() {
         </div>
       </motion.div>
 
-      {/* Group Project Credits Section */}
-      <div className="space-y-4">
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <h3 className="text-xl font-extrabold text-slate-900 dark:text-white">Group Project Team</h3>
-            <p className="text-xs font-semibold text-brand-600 dark:text-brand-400">
-              Group project by Baidurja Biswas, Rahul Khurana, Khushbu Gandhi, Vanshika Maheshwari, Abhishek Gore
-            </p>
-          </div>
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-            <Users size={14} /> 5 Team Members
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {TEAM.map((m, idx) => (
-            <motion.div
-              key={m.name}
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: idx * 0.08 }}
-              className="glass-card flex flex-col justify-between p-5 transition-all hover:-translate-y-1 hover:shadow-xl"
-            >
-              <div>
-                <div
-                  className={`flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr ${m.color} text-base font-black text-white shadow-md shadow-brand-500/20`}
-                >
-                  {m.name
-                    .split(" ")
-                    .map((n) => n[0])
-                    .join("")}
-                </div>
-                <h4 className="mt-4 text-base font-extrabold text-slate-900 dark:text-white">{m.name}</h4>
-                <p className="mt-1 text-xs font-bold text-brand-600 dark:text-brand-400">{m.role}</p>
-                <p className="mt-3.5 text-xs text-slate-500 dark:text-slate-400">{m.description}</p>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-      </div>
 
       {/* Problem & Solution Grid */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">

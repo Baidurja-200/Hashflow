@@ -203,10 +203,10 @@ export default function Login() {
           </motion.div>
         </div>
 
-        {/* Team project footer section */}
+        {/* Footer section */}
         <footer className="mt-8 flex w-full max-w-5xl items-center justify-between rounded-2xl border border-white/10 bg-slate-900/40 p-4 backdrop-blur-md">
           <p className="mx-auto text-xs font-semibold text-slate-400 text-center">
-            Group project by <span className="text-white font-bold">Baidurja Biswas</span>, <span className="text-white font-bold">Rahul Khurana</span>, <span className="text-white font-bold">Khushbu Gandhi</span>, <span className="text-white font-bold">Vanshika Maheshwari</span>, <span className="text-white font-bold">Abhishek Gore</span>
+            Hashflow &bull; Immutable Blockchain Three-Way Match &amp; Fraud Prevention Platform
           </p>
         </footer>
       </div>

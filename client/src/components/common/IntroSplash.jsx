@@ -123,7 +123,7 @@ export default function IntroSplash({ onComplete }) {
         <span className="mt-2 text-[10px] font-mono text-slate-400">Initialising Ledger Engine... {progress}%</span>
       </div>
 
-      {/* Team Credits Banner */}
+      {/* System Status Banner */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -132,12 +132,7 @@ export default function IntroSplash({ onComplete }) {
       >
         <div className="rounded-2xl border border-white/10 bg-white/5 px-6 py-3 backdrop-blur-md">
           <p className="text-xs font-semibold text-slate-300">
-            Group project by{" "}
-            <span className="font-bold text-white">Baidurja Biswas</span>,{" "}
-            <span className="font-bold text-white">Rahul Khurana</span>,{" "}
-            <span className="font-bold text-white">Khushbu Gandhi</span>,{" "}
-            <span className="font-bold text-white">Vanshika Maheshwari</span>,{" "}
-            <span className="font-bold text-white">Abhishek Gore</span>
+            Enterprise Grade &bull; Real-time Cryptographic Verification
           </p>
         </div>
       </motion.div>

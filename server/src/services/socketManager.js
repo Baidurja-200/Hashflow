@@ -8,7 +8,7 @@ import monitorBus from "./monitorBus.js";
 
 let io = null;
 
-// sessionKey (e.g. "Rahul (Vendor)") -> { sessionId, name, role, nodeName, lastActive, socketId }
+// sessionKey (e.g. "User-Vendor") -> { sessionId, name, role, nodeName, lastActive, socketId }
 const activeSessions = new Map();
 
 /**
